@@ -1,10 +1,10 @@
 +++
 title = 'Countdown Timer'
 date = 2024-05-11T12:19:33-04:00
-draft = false
+draft = true
 description = "The first project I coded, built to learn HTML, CSS and JavaScript."
 # Keeps the old web address working
-aliases = ["/tech/countdown-timer/"]
+aliases = ["/tech/countdown-timer/", "/tech/mini-projects/countdown-timer/"]
 +++
 
 Creating your own project is the best way to learn a tech skill. It's also a great way to show potential employers that you know a skill, especially if you do not have formal experience in that role. 

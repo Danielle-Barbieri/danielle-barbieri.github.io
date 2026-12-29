@@ -2,6 +2,10 @@
 title = 'What I Learned About Starting With an MVP'
 date = 2026-12-28T13:00:00-05:00
 draft = false
+# Shows this article on the home page
+featured = true
+# Keeps the old web address working
+aliases = ["/tech/starting-with-an-mvp/"]
 description = "I once built a tool with so many features that it was too hard to use. Here's what I'm doing differently with HeyAxol."
 +++
 A few years ago, I built a robust Excel sheet to replace an EMR (electronic medical record). I started with too many features at once, and I kept adding bells and whistles until the sheet was too difficult to use in the simplest way possible.

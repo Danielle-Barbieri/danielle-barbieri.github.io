@@ -89,12 +89,15 @@ a:focus-visible, input:focus-visible { outline: 3px solid var(--teal); outline-o
 .hero ol, .hero ul { margin: 0; padding-left: 1.4rem; }
 .hero li { margin-bottom: 0.35rem; }
 
-/* Post lists */
+/* Home page articles and post lists */
 main { padding-block: 3rem 5rem; }
-.group + .group { margin-top: 4rem; }
-.group h2 { font-size: 2rem; margin-bottom: 1rem; }
-.group h2 a { color: inherit; text-decoration-color: transparent; }
-.group h2 a:hover { text-decoration-color: var(--marigold); }
+.featured h2 { font-size: 1.5rem; margin-bottom: 1.5rem; }
+.featured-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 2.5rem clamp(2rem, 6vw, 5rem); }
+.featured-list article { border-top: 4px solid var(--marigold); padding-top: 1.25rem; }
+.featured-list h3 { font-size: clamp(1.75rem, 3.5vw, 2.25rem); }
+.featured-list h3 a { color: var(--ink); text-decoration-color: transparent; }
+.featured-list h3 a:hover { text-decoration-color: var(--marigold); }
+.featured-list p { font-size: 1.1875rem; margin: 0.85rem 0 0; max-width: 34ch; }
 
 .post { padding-block: 1.75rem; border-top: 1px solid var(--line); }
 main > .posts > .post:first-child { border-top: 0; padding-top: 0; }

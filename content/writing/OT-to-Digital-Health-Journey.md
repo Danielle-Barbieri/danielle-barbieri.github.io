@@ -2,6 +2,11 @@
 title = 'My OT to Digital Health Journey'
 date = 2024-05-10T19:44:12-04:00
 draft = false
+# Shows this article on the home page
+featured = true
+# Keeps the old web address working
+aliases = ["/ot-journey/ot-to-digital-health-journey/"]
+description = "How I moved from occupational therapy into digital health, and the programs that helped me get there."
 +++
 Recently, many therapists have reached out to ask me how I transitioned into non-clinical work. My intention with this post is to list my journey. That way, when we do talk, we can skip my background and jump into your questions.
 

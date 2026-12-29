@@ -14,6 +14,6 @@ Below, find 3 infographics that can be used to:
 
 See below:
 
-![The 8 Senses Infographic](/ot-journey/images/sensory1.png)
-![The 8 Senses Infographic](/ot-journey/images/sensory2.png)
-![The 8 Senses Infographic](/ot-journey/images/sensory3.png)
+![The 8 Senses Infographic](/writing/images/sensory1.png)
+![The 8 Senses Infographic](/writing/images/sensory2.png)
+![The 8 Senses Infographic](/writing/images/sensory3.png)

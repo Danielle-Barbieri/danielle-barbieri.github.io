@@ -1,10 +1,10 @@
 +++
 title = 'Spreadsheet Automations'
 date = 2024-05-10T21:26:27-04:00
-draft = false
+draft = true
 description = "How shared spreadsheets can help small teams that lack the budget for a CRM."
 # Keeps the old web address working
-aliases = ["/tech/spreadsheet-automations/"]
+aliases = ["/tech/spreadsheet-automations/", "/tech/mini-projects/spreadsheet-automations/"]
 +++
 Google sheets and Excel can be enabled to do highly functional tasks. 
 

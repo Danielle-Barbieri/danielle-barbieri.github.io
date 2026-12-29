@@ -6,14 +6,16 @@
 </div>
 {{ end }}
 {{ define "main" }}
-{{ range .Site.Params.navlinks }}
-  {{ with $.Site.GetPage (printf "/%s" (strings.TrimSuffix "/" .url)) }}
-    {{ if .IsSection }}
-    <section class="group">
-      <h2><a href="{{ .RelPermalink }}">{{ partial "page-title.html" . }}</a></h2>
-      {{ partial "section-posts.html" . }}
-    </section>
+{{/* Articles with "featured = true" at the top of their file, newest first. */}}
+<section class="featured">
+  <h2>Featured writing</h2>
+  <div class="featured-list">
+    {{ range where .Site.RegularPages "Params.featured" true }}
+    <article>
+      <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+      {{ with .Description }}<p>{{ . }}</p>{{ end }}
+    </article>
     {{ end }}
-  {{ end }}
-{{ end }}
+  </div>
+</section>
 {{ end }}
