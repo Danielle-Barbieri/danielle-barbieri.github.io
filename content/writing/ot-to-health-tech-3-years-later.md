@@ -4,6 +4,8 @@ date = 2026-12-29T00:00:00-05:00
 draft = false
 # Shows this article on the home page
 featured = true
+# Keeps the old web address working
+aliases = ["/writing/ot-to-digital-health-3-years-later/"]
 description = "What I'd tell clinicians moving into tech now: choose coaching carefully, network in person, and build something."
 +++
 I [first wrote about my move from occupational therapy (OT) to digital health](/writing/ot-to-digital-health-journey/) in 2024. Since then, I've refined what I think matters most:

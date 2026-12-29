@@ -8,7 +8,7 @@ featured = false
 aliases = ["/ot-journey/ot-to-digital-health-journey/"]
 description = "How I moved from occupational therapy into digital health, and the programs that helped me get there."
 +++
-*Update: read what I think matters most now in [My OT to Health Tech Journey: 3 Years Later](/writing/ot-to-digital-health-3-years-later/).*
+*Update: read what I think matters most now in [My OT to Health Tech Journey: 3 Years Later](/writing/ot-to-health-tech-3-years-later/).*
 
 Recently, many therapists have reached out to ask me how I transitioned into non-clinical work. My intention with this post is to list my journey. That way, when we do talk, we can skip my background and jump into your questions.
 
