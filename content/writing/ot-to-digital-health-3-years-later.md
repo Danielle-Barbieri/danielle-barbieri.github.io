@@ -1,5 +1,5 @@
 +++
-title = 'My OT to Digital Health Journey: 3 Years Later'
+title = 'My OT to Health Tech Journey: 3 Years Later'
 date = 2026-12-29T00:00:00-05:00
 draft = false
 # Shows this article on the home page
