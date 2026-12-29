@@ -1,0 +1,19 @@
+{{ define "intro" }}
+{{/* The first image in content/about/index.md becomes the portrait. */}}
+<div class="wrap hero">
+  <h1>{{ .Site.Title }}</h1>
+  {{ .Content }}
+</div>
+{{ end }}
+{{ define "main" }}
+{{ range .Site.Params.navlinks }}
+  {{ with $.Site.GetPage (printf "/%s" (strings.TrimSuffix "/" .url)) }}
+    {{ if .IsSection }}
+    <section class="group">
+      <h2><a href="{{ .RelPermalink }}">{{ partial "page-title.html" . }}</a></h2>
+      {{ partial "section-posts.html" . }}
+    </section>
+    {{ end }}
+  {{ end }}
+{{ end }}
+{{ end }}

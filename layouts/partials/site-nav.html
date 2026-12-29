@@ -1,0 +1,10 @@
+<header class="wrap site-nav">
+  <a class="brand" href="{{ "/" | relURL }}">{{ .Site.Title }}</a>
+  <nav aria-label="Main">
+    {{ $here := .RelPermalink }}
+    {{ range .Site.Params.navlinks }}
+    {{ $url := .url | relURL }}
+    <a href="{{ $url }}"{{ if eq $url $here }} aria-current="page"{{ else if hasPrefix $here $url }} aria-current="true"{{ end }}>{{ .name }}</a>
+    {{ end }}
+  </nav>
+</header>

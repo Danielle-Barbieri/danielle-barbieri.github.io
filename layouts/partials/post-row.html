@@ -1,0 +1,12 @@
+{{ $image := findRE `<img[^>]*>` .Content 1 }}
+<article class="post{{ if $image }} has-thumb{{ end }}">
+  <div>
+    <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+    {{ partial "post-meta.html" . }}
+    {{ with .Description | default (.Plain | htmlUnescape | truncate 170) }}<p>{{ . }}</p>{{ end }}
+  </div>
+  {{ with $image }}
+  {{ $src := index . 0 | replaceRE `.*src="?([^" >]+).*` "$1" }}
+  <img class="thumb" src="{{ $src }}" alt="" loading="lazy">
+  {{ end }}
+</article>

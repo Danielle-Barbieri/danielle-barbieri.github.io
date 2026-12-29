@@ -1,0 +1,7 @@
+<footer class="site-footer">
+  <div class="wrap">
+    {{ range .Site.Params.sidebarAbout }}<p class="tagline">{{ . | safeHTML }}</p>{{ end }}
+    {{ partial "social_buttons_in_sidebar.html" . }}
+    <p class="credit">{{ with .Site.Params.copyright }}{{ . | safeHTML }} | {{ end }}{{ partial "attribution.html" . }}</p>
+  </div>
+</footer>

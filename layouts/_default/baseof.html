@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en-us">
+<head>{{ partial "head.html" . }}</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="band">
+    {{ partial "site-nav.html" . }}
+    {{ block "intro" . }}
+    <div class="wrap page-title">
+      <h1>{{ partial "page-title.html" . }}</h1>
+      {{ partial "post-meta.html" . }}
+    </div>
+    {{ end }}
+  </div>
+  <main id="main" class="wrap">{{ block "main" . }}{{ end }}</main>
+  {{ partial "footer.html" . }}
+</body>
+</html>

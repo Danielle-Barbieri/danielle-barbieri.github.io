@@ -1,5 +1,4 @@
 baseURL = 'https://daniellebarbieri.org/'
-languageCode = 'en-us'
 title = 'Danielle Barbieri'
 theme = 'hugo-creative-portfolio-theme'
 
@@ -7,7 +6,7 @@ theme = 'hugo-creative-portfolio-theme'
 # Style options: default (pink), blue, green, pink, red, sea, violet
 # Use custom.css for your custom styling
 style = "sea"
-description = "Danielle Barbieri's Blog"
+description = "Portfolio of Danielle Barbieri, a co-founder and aspiring product manager who works with early startups."
 copyright = "&copy;2024 Danielle Barbieri"
 sidebarAbout = [
     "People oriented & tech-savvy professional who strives to create a positive change on outdated systems from the outside in",
@@ -44,10 +43,6 @@ email = "you@yoursite.com"
 name = "About"
 url = "about/"
 home = true
-
-[[params.navlinks]]
-name = "Email List"
-url = "email-list/"
 
 [[params.navlinks]]
 name = "Tech"

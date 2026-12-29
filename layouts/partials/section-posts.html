@@ -1,0 +1,5 @@
+{{/* A section's own pages, then one link per subfolder (such as Mini Projects). What is inside a subfolder shows only on its own page. */}}
+<div class="posts">
+  {{ range .RegularPages }}{{ partial "post-row.html" . }}{{ end }}
+  {{ range .Sections }}{{ partial "post-row.html" . }}{{ end }}
+</div>

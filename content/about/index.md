@@ -1,8 +1,12 @@
-![selfie](/about/images/selfie.png)
++++
+title = 'About'
+# Uses the layout in layouts/about
+type = 'about'
++++
+![Danielle Barbieri smiling in a garden of lavender](/about/images/portrait.jpg)
 
-Associate Clinical Product Manager with a unique background in occupational therapy.
+Co-founder and aspiring product manager who feels at home in early startups.
 
-This page will be a mixed bag, but will generally contain the following:
-1. Useful homemade tools, such as coded google sheets pages
-2. My review of low-budget tools on the market
-3. My journey from OT to technology
+I'm an ideas person and a prioritizer. I like coming up with what a product could be, then deciding what to build first and what can wait.
+
+I started out as an occupational therapist, where I learned to pay attention to what people need. Here you'll find the products I've worked on, the small tools I've built, and how I got from OT to tech.

@@ -1,0 +1,7 @@
+{{- /* Prefer the menu name, so "OT Journey" is not shown as "Ot Journeys". */ -}}
+{{- $title := .Title -}}
+{{- $path := strings.Trim .RelPermalink "/" -}}
+{{- range .Site.Params.navlinks -}}
+  {{- if eq (strings.Trim .url "/") $path -}}{{- $title = .name -}}{{- end -}}
+{{- end -}}
+{{- $title -}}

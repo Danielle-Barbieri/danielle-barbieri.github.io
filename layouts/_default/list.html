@@ -1,0 +1,8 @@
+{{ define "main" }}
+{{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}
+{{ if .IsSection }}
+{{ partial "section-posts.html" . }}
+{{ else }}
+<div class="posts">{{ range .Pages }}{{ partial "post-row.html" . }}{{ end }}</div>
+{{ end }}
+{{ end }}

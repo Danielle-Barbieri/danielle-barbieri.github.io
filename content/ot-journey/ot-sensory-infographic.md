@@ -1,7 +1,7 @@
 +++
 title = 'The 8 Senses Infographic'
 date = 2024-05-10T21:56:17-04:00
-draft = false
+draft = true
 +++
 Did you know that there are 8 senses? I only learned about 5 in elementary school. I also learned that Pluto was a planet ...
 

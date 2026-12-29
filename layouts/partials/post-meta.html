@@ -1,0 +1,11 @@
+{{- /* Work and projects show role and period, if set. Other posts show their date. */ -}}
+{{- if .IsPage -}}
+  {{- $bits := slice -}}
+  {{- with .Params.role }}{{ $bits = $bits | append . }}{{ end -}}
+  {{- with .Params.period }}{{ $bits = $bits | append . }}{{ end -}}
+  {{- if $bits -}}
+    <p class="meta">{{ delimit $bits ", " }}</p>
+  {{- else if and (ne .Section "tech") (not .Date.IsZero) -}}
+    <p class="meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time></p>
+  {{- end -}}
+{{- end -}}
